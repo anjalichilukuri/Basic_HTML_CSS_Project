@@ -1,0 +1,117 @@
+General Styles 
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;     /*light gray*/
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+h3 {
+    font-size: 20px;
+    color: #333; /*dark gray*/
+    text-align: center;
+}
+
+a {
+    color: #1e90ff;
+    text-decoration: none;
+    display: block;
+    /*text-align: center;*/
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+
+.career-paths {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.career-row {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.career-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 22%; 
+    margin: 10px;
+    text-align: center;
+}
+
+.career-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.career-card a {
+    color: #1e90ff;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px 0;
+    
+}
+
+footer p:last-child {
+    font-style: italic;  /* Optional for a personal touch */
+}
+
+
+
+@media (max-width: 768px) {
+    .career-card {
+        width: 45%;  
+    }
+}
+
+@media (max-width: 480px) {
+    .career-card {
+        width: 90%;  
+    }
+}
+
+/*1.flex-wrap:if screen size is too small it will move to next row>
+2.Normally, elements in a container will stack one below the other (like a list).
+ With display: flex;, the items can be placed horizontally in a row 
+ flex-wrap is used to control the display flex,normally display flex is 
+ used in single to move intlo new lines it can hlep
+ 3.spce-around:equal space around item
+ 4.space-between:equal space between them
